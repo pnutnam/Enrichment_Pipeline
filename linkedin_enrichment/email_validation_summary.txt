@@ -1,0 +1,54 @@
+=== EMAIL VALIDATION SUMMARY ===
+
+--- FOUND EMAILS ---
+- Amy Dickerson (amy@22plasticsurgery.com) | Sources: adobe.com
+- Neal Moores (neal.moores@22plasticsurgery.com) | Sources: office365.com
+- Jamie McDonald (jmcdonald@22plasticsurgery.com) | Sources: office365.com
+- Niel Nickolaisen (niel@JourneyTeam.com) | Sources: office365.com
+- Ed Roberson (ed@JourneyTeam.com) | Sources: office365.com
+- Grant Brimhall (grant.brimhall@JourneyTeam.com) | Sources: lastpass.com
+- Kalani Needham (kalani.needham@JourneyTeam.com) | Sources: lastpass.com
+- Andrew Melchior (andrew@avalaunchmedia.com) | Sources: hubspot.com
+- David Mink (david@avalaunchmedia.com) | Sources: lastpass.com
+- Aaron Marks, MS (aaron@avalaunchmedia.com) | Sources: lastpass.com
+- Francklin Francklin (francklin@camrise.com) | Sources: zoho.com
+- Clark Graff (cgraff@edgehomes.com) | Sources: hubspot.com
+- Jeff Kirk (jeff@edgehomes.com) | Sources: hubspot.com
+- Brian Medinger (bmedinger@edgehomes.com) | Sources: office365.com
+- Tim Kopp (tim@g2.com) | Sources: adobe.com
+- Godard Abel (godard@g2.com) | Sources: twitter.com
+- Amy Archuleta (amy.archuleta@hausofaestheticsslc.com) | Sources: adobe.com a•••••a@g•••••l.com
+- David Moore (david@hickorymechanical.com) | Sources: office365.com
+- Adam Holland (adam@hickorymechanical.com) | Sources: adobe.com A•••••7@G•••••L.COM
+- CJ Southers (cj@hickorymechanical.com) | Sources: office365.com
+- Matthew Coles (matthew@maceymedia.com) | Sources: adobe.com
+- Jake Rathbun (jake@maceymedia.com) | Sources: twitter.com
+- Penny Stark (penny@nwhba.net) | Sources: office365.com
+- Lelana Wilson (lelana@nwhba.net) | Sources: eventbrite.com
+- Lee M. Wells (lee@ovationhomesutah.com) | Sources: office365.com
+- Amber Wykstra (amber@ovationhomesutah.com) | Sources: hubspot.com
+- Craig Jacobsen (craig@ovationhomesutah.com) | Sources: adobe.com
+- Joe Christensen (joe@ovationhomesutah.com) | Sources: hubspot.com
+- Christopher Deak (christopher@photonicausa.com) | Sources: hubspot.com
+- Orlando Garcia (orlando@photonicausa.com) | Sources: hubspot.com
+- Rui Estanqueiro (rui@photonicausa.com) | Sources: lastpass.com
+- Robert W. (robert@raineyhomes.com) | Sources: office365.com
+- Justin Taylor (justin.taylor@raineyhomes.com) | Sources: twitter.com
+- Joe Rainey (joe@raineyhomes.com) | Sources: amazon.com
+- Kevin Pike (kevin@rankfuse.com) | Sources: lastpass.com
+- Lauren Underwood (lauren@rankfuse.com) | Sources: lastpass.com
+- Maggie Maenner (maggie@rankfuse.com) | Sources: lastpass.com
+- Colette Quinn (colette@real-insights.com) | Sources: wordpress.com
+- Frank Larsen (frank.larsen@seemycampsite.com) | Sources: office365.com
+- Joellen Runia (joellen.runia@spatrouve.com) | Sources: amazon.com
+- Alex B. Leeman (aleeman@utahfirst.com) | Sources: office365.com
+- Hilea Walker (hilea_walker@utahfirst.com) | Sources: office365.com
+- Micah Stanford (mstanford@utahfirst.com) | Sources: eventbrite.com
+- Eric Harper (eharper@valorhomes.com) | Sources: eventbrite.com
+- Bryce Millecam (bmillecam@valorhomes.com) | Sources: twitter.com
+
+--- DOMAINS WITH MX BUT NO HITS ---
+- sorinmedicalny.com
+- twotalldigitalmarketing.com
+
+--- DOMAINS WITH NO MX (SKIPPED) ---

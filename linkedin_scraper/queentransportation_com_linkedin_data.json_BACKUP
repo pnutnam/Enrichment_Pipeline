@@ -1,0 +1,90 @@
+{
+  "employee_count": "View all 13 employees",
+  "follower_count": null,
+  "about": "us\nWebsite\nhttp://queentransportation.com\nExternal link for Queen Transportation\nIndustry\nTransportation/Trucking/Railroad\nCompany size\n11-50 employees\nHeadquarters\nIndianapolis, Indiana",
+  "location": null,
+  "url": "https://www.linkedin.com/company/queen-transportation",
+  "industry": "Transportation/Trucking/Railroad",
+  "type": null,
+  "specialties": null,
+  "website": "http://queentransportation.com",
+  "company_size": "11-50 employees",
+  "headquarters": "Indianapolis, Indiana",
+  "founded": null,
+  "locations": [],
+  "employees": [
+    {
+      "name": "Diallo Sekou",
+      "url": "https://www.linkedin.com/in/diallo-sekou-31916256",
+      "headline": null
+    },
+    {
+      "name": "Michael Selemon",
+      "url": "https://www.linkedin.com/in/michael-selemon-52369917b",
+      "headline": null
+    },
+    {
+      "name": "Queen rent-a-car null",
+      "url": "https://me.linkedin.com/in/queen-rent-a-car-null-099b63191",
+      "headline": null
+    },
+    {
+      "name": "Katie Reape",
+      "url": "https://www.linkedin.com/in/katie-reape-7325a41a0",
+      "headline": null
+    }
+  ],
+  "similar_pages": [
+    {
+      "name": "Wipes.com",
+      "url": "https://www.linkedin.com/company/fitwipes-llc?trk=similar-pages",
+      "industry": "Health, Wellness & Fitness"
+    },
+    {
+      "name": "PLITEK\u00ae",
+      "url": "https://www.linkedin.com/company/plitek?trk=similar-pages",
+      "industry": "Plastics Manufacturing"
+    },
+    {
+      "name": "VineyardBrokerage",
+      "url": "https://www.linkedin.com/company/vineyardbrokerage?trk=similar-pages",
+      "industry": "Transportation, Logistics, Supply Chain and Storage"
+    },
+    {
+      "name": "Plastic Express",
+      "url": "https://www.linkedin.com/company/plastic-express?trk=similar-pages",
+      "industry": "Truck Transportation"
+    },
+    {
+      "name": "American Builders Supply",
+      "url": "https://www.linkedin.com/company/american-builders-supply?trk=similar-pages",
+      "industry": "Building Materials"
+    },
+    {
+      "name": "R+D Automation",
+      "url": "https://www.linkedin.com/company/rdcustomautomation?trk=similar-pages",
+      "industry": "Automation Machinery Manufacturing"
+    },
+    {
+      "name": "Conectiv Supply Chain Solutions",
+      "url": "https://www.linkedin.com/company/conectiv-supply-chain-solutions?trk=similar-pages",
+      "industry": "Manufacturing"
+    },
+    {
+      "name": "NPK",
+      "url": "https://www.linkedin.com/company/npki?trk=similar-pages",
+      "industry": "Construction"
+    },
+    {
+      "name": "Bernhardt Furniture",
+      "url": "https://www.linkedin.com/company/bernhardtfurniture?trk=similar-pages",
+      "industry": "Furniture and Home Furnishings Manufacturing"
+    },
+    {
+      "name": "Pickle Robot Company",
+      "url": "https://www.linkedin.com/company/pickle-robot-company?trk=similar-pages",
+      "industry": "Automation Machinery Manufacturing"
+    }
+  ],
+  "name": "Queen Transportation"
+}

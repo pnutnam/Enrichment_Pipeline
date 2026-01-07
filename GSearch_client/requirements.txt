@@ -1,0 +1,5 @@
+requests
+tenacity
+fake-useragent
+python-dotenv
+pandas
